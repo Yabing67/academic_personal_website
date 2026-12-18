@@ -53,14 +53,14 @@ $darker-gray                : mix(#000, $gray, 60%);
 $light-gray                 : mix(#fff, $gray, 50%);
 $lighter-gray               : mix(#fff, $gray, 90%);
 
-$body-color                 : #fbfbfa;
-$background-color           : #fbfbfa;
-$code-background-color      : #fafafa;
+$body-color                 : #141a20;
+$background-color           : #141a20; // asphalt
+$code-background-color      : #1b232b;
 $code-background-color-dark : $light-gray;
-$text-color                 : #1e2933; // asphalt ink
-$border-color               : $lighter-gray;
+$text-color                 : #d9dee2; // light on asphalt
+$border-color               : #2b3641;
 
-$primary-color              : #5b6670;
+$primary-color              : #8a959e;
 $success-color              : #62c462;
 $warning-color              : #f89406;
 $danger-color               : #ee5f5b;
@@ -93,10 +93,10 @@ $xing-color                 : #006567;
 $lane-yellow                : #f2b705;
 
 /* links */
-$link-color                 : #1f5f99;
-$link-color-hover           : mix(#000, $link-color, 25%);
-$link-color-visited         : mix(#fff, $link-color, 25%);
-$masthead-link-color        : #1e2933;
+$link-color                 : #8cc0ee;
+$link-color-hover           : #b9dafa;
+$link-color-visited         : #a9c8e6;
+$masthead-link-color        : #d9dee2;
 $masthead-link-color-hover  : mix(#000, $primary-color, 25%);
 
 

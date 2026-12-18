@@ -1,7 +1,8 @@
 /* ==========================================================================
    Site customisations
-   Palette: asphalt ink #1e2933, paper #fbfbfa, link blue #1f5f99,
-   lane-marking yellow #f2b705 (markers only, never text).
+   Dark palette: asphalt #141a20, raised #1b232b, rule #2b3641,
+   text #d9dee2, muted #8a959e, link blue #8cc0ee,
+   lane-marking yellow #f2b705 (markers only, never body text).
    Signature: a dashed lane-marking rule under page titles.
    ========================================================================== */
 
@@ -124,43 +125,74 @@ button:focus-visible {
   color: $primary-color;
 }
 
+/* Surfaces the base theme hard-codes as white */
+.greedy-nav .hidden-links {
+  background: #1b232b;
+  border-color: $border-color;
+}
+
+.author__urls {
+  background: #1b232b;
+  border-color: $border-color;
+
+  &:after { border-color: #1b232b transparent; }
+
+  @include breakpoint($large) {
+    background: transparent;
+  }
+
+  .fa-map-marker,
+  .fa-github,
+  .fa-map-marker-alt {
+    color: $text-color;
+  }
+}
+
+.greedy-nav .hidden-links a:hover {
+  background: #26303a;
+}
+
+.greedy-nav button {
+  background-color: #26303a;
+}
+
+.btn--inverse {
+  background-color: transparent;
+  color: $text-color !important;
+  border-color: $border-color !important;
+
+  &:hover {
+    background-color: #26303a;
+    color: #fff !important;
+  }
+}
+
+.page__footer {
+  background: #10151a;
+  color: $primary-color;
+  border-top: 1px solid $border-color;
+
+  a { color: #b9c3cb; }
+}
+
+.author__avatar img {
+  border-color: $border-color;
+}
+
+::selection {
+  background: rgba($lane-yellow, 0.35);
+  color: #fff;
+}
+
+h1, h2, h3, h4, .page__title {
+  color: #f1f3f5;
+}
+
 /* ==========================================================================
-   Photography: the one dark room of the site
+   Photography: wider page, gallery grid
    ========================================================================== */
 
 body.photo-page {
-  background: #141a20;
-  color: #d9dee2;
-
-  .masthead,
-  .greedy-nav,
-  .greedy-nav .hidden-links {
-    background: #141a20;
-    border-color: #26303a;
-  }
-
-  .greedy-nav a {
-    color: #d9dee2;
-
-    &:hover { color: #fff; }
-  }
-
-  .greedy-nav button {
-    background-color: #26303a;
-  }
-
-  .page__title {
-    color: #fff;
-  }
-
-  .page__footer {
-    background: #141a20;
-    color: #8a959e;
-    border-top-color: #26303a;
-
-    a { color: #b9c3cb; }
-  }
-
   #main {
     max-width: 1400px;
   }
