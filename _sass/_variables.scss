@@ -28,8 +28,8 @@ $bodoni                     : "Bodoni MT", serif;
 $calisto                    : "Calisto MT", serif;
 $garamond                   : Garamond, serif;
 
-$global-font-family         : $sans-serif;
-$header-font-family         : $sans-serif;
+$global-font-family         : "Atkinson Hyperlegible", $sans-serif;
+$header-font-family         : "Atkinson Hyperlegible", $sans-serif;
 $caption-font-family        : $serif;
 
 /* type scale */
@@ -53,14 +53,14 @@ $darker-gray                : mix(#000, $gray, 60%);
 $light-gray                 : mix(#fff, $gray, 50%);
 $lighter-gray               : mix(#fff, $gray, 90%);
 
-$body-color                 : #fff;
-$background-color           : #fff;
+$body-color                 : #fbfbfa;
+$background-color           : #fbfbfa;
 $code-background-color      : #fafafa;
 $code-background-color-dark : $light-gray;
-$text-color                 : $dark-gray;
+$text-color                 : #1e2933; // asphalt ink
 $border-color               : $lighter-gray;
 
-$primary-color              : #7a8288;
+$primary-color              : #5b6670;
 $success-color              : #62c462;
 $warning-color              : #f89406;
 $danger-color               : #ee5f5b;
@@ -89,11 +89,14 @@ $youtube-color              : #bb0000;
 $xing-color                 : #006567;
 
 
+/* site accent: lane-marking yellow, used only for markers, never for text */
+$lane-yellow                : #f2b705;
+
 /* links */
-$link-color                 : $info-color;
+$link-color                 : #1f5f99;
 $link-color-hover           : mix(#000, $link-color, 25%);
 $link-color-visited         : mix(#fff, $link-color, 25%);
-$masthead-link-color        : $primary-color;
+$masthead-link-color        : #1e2933;
 $masthead-link-color-hover  : mix(#000, $primary-color, 25%);
 
 

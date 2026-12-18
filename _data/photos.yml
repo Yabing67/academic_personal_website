@@ -1,0 +1,30 @@
+# Photos shown on the Photography page, in this order.
+# To add a photo: put the file in images/photography/ and add an entry below.
+#   file:    file name in images/photography/
+#   title:   short caption
+#   place:   where it was taken (optional)
+#   year:    when it was taken (optional)
+- file: photo-01.jpg
+  title: "Replace with your photo"
+  place: "Karlsruhe"
+  year: 2024
+- file: photo-02.jpg
+  title: "Replace with your photo"
+  place: "Black Forest"
+  year: 2024
+- file: photo-03.jpg
+  title: "Replace with your photo"
+  place: "Beijing"
+  year: 2023
+- file: photo-04.jpg
+  title: "Replace with your photo"
+  place: "Wolfsburg"
+  year: 2022
+- file: photo-05.jpg
+  title: "Replace with your photo"
+  place: ""
+  year:
+- file: photo-06.jpg
+  title: "Replace with your photo"
+  place: ""
+  year:
