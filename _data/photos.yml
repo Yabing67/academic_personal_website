@@ -3,28 +3,38 @@
 #   file:    file name in images/photography/
 #   title:   short caption
 #   place:   where it was taken (optional)
-#   year:    when it was taken (optional)
-- file: photo-01.jpg
-  title: "Replace with your photo"
-  place: "Karlsruhe"
-  year: 2024
-- file: photo-02.jpg
-  title: "Replace with your photo"
-  place: "Black Forest"
-  year: 2024
-- file: photo-03.jpg
-  title: "Replace with your photo"
-  place: "Beijing"
-  year: 2023
-- file: photo-04.jpg
-  title: "Replace with your photo"
-  place: "Wolfsburg"
-  year: 2022
-- file: photo-05.jpg
-  title: "Replace with your photo"
+#   credit:  photographer, for photos that are not your own (optional)
+#   source:  link to the original photo (optional)
+#
+# The current photos are free stock photos from Unsplash (Unsplash License),
+# used as stand-ins until they are replaced with your own.
+- file: yosemite-river.jpg
+  title: "River at first light"
+  place: "Yosemite Valley, USA"
+  credit: "Bailey Zindel"
+  source: "https://unsplash.com/photos/NRQV-hBF10M"
+- file: valley-road.jpg
+  title: "Low sun over a valley road"
   place: ""
-  year:
-- file: photo-06.jpg
-  title: "Replace with your photo"
-  place: ""
-  year:
+  credit: "v2osk"
+  source: "https://unsplash.com/photos/1Z2niiBPg5A"
+- file: misty-forest.jpg
+  title: "River through a misty pine forest"
+  place: "Sierra Nevada, USA"
+  credit: "pine watt"
+  source: "https://unsplash.com/photos/2Hzmz15wGik"
+- file: yukon-mountains.jpg
+  title: "Snow-capped mountains above a river valley"
+  place: "Yukon, Canada"
+  credit: "Kalen Emsley"
+  source: "https://unsplash.com/photos/Bkci_8qcdvQ"
+- file: lago-di-braies.jpg
+  title: "Wooden boats on the lake"
+  place: "Lago di Braies, Italy"
+  credit: "Pietro De Grandi"
+  source: "https://unsplash.com/photos/T7K4aEPoGGk"
+- file: multnomah-falls.jpg
+  title: "Bridge over the falls"
+  place: "Multnomah Falls, USA"
+  credit: "Blake Verdoorn"
+  source: "https://unsplash.com/photos/cssvEZacHvQ"

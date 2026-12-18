@@ -212,6 +212,10 @@ body.photo-page {
   }
 }
 
+.photo-credit {
+  a { color: inherit; }
+}
+
 .photo-intro {
   color: #a3adb5;
 }
@@ -229,7 +233,7 @@ body.photo-page {
   break-inside: avoid;
   margin: 0 0 1.25rem;
 
-  a {
+  > a {
     display: block;
     line-height: 0;
   }
@@ -241,7 +245,7 @@ body.photo-page {
     transition: opacity 0.2s ease;
   }
 
-  a:hover img {
+  > a:hover img {
     opacity: 0.85;
   }
 
