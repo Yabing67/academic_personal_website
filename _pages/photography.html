@@ -1,0 +1,23 @@
+---
+layout: single
+title: "Photography"
+permalink: /photography/
+author_profile: false
+classes: wide photo-page
+---
+
+{% include base_path %}
+
+<p class="photo-intro">A selection of photos I have taken. Click a photo to see it larger.</p>
+
+<div class="photo-grid">
+{% for photo in site.data.photos %}
+  {% capture caption %}{{ photo.title }}{% if photo.place and photo.place != "" %}, {{ photo.place }}{% endif %}{% if photo.year %}, {{ photo.year }}{% endif %}{% endcapture %}
+  <figure class="photo-grid__item">
+    <a href="{{ base_path }}/images/photography/{{ photo.file }}" class="image-popup" title="{{ caption | strip | escape }}">
+      <img src="{{ base_path }}/images/photography/{{ photo.file }}" alt="{{ caption | strip | escape }}" loading="lazy">
+    </a>
+    <figcaption>{{ caption | strip }}</figcaption>
+  </figure>
+{% endfor %}
+</div>

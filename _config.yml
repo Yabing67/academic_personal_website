@@ -10,10 +10,10 @@ locale                   : "en-US"
 title                    : "Yabing Wang"
 title_separator          : "-"
 name                     : &name "Yabing Wang"
-description              : &description "Master in autonomous driving"
+description              : &description "Autonomous driving engineer in Karlsruhe. CV, projects, photography and hobbies."
 url                      : https://yabing67.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "Yabing67/yabing67.github.io"
+repository               : "Yabing67/academic_personal_website"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -73,7 +73,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               :  false # false (default), "google", "google-universal", "custom"
   google:
     tracking_id          :
 
@@ -82,10 +82,10 @@ analytics:
 author:
   name             : "Yabing Wang"
   avatar           : "IMG_scaled_43.jpeg"
-  bio              : "M.Sc in Autonomous Driving"
+  bio              : "Autonomous driving engineer, M.Sc. from KIT"
   location         : "Karlsruhe Germany"
   employer         :
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           :
   # googlescholar    : "http://yourfullgooglescholarurl.com"
   email            :
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
@@ -103,7 +103,7 @@ author:
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         :
-  orcid            : "http://orcid.org/yourorcidurl"
+  orcid            :
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
