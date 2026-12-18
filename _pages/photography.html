@@ -8,16 +8,17 @@ classes: wide photo-page
 
 {% include base_path %}
 
-<p class="photo-intro">A selection of photos I have taken. Click a photo to see it larger.</p>
+<p class="photo-intro">My own photos are coming soon. Until then, these landscapes are free photos from <a href="https://unsplash.com/license">Unsplash</a>, credited to their photographers. Click a photo to see it larger.</p>
 
 <div class="photo-grid">
 {% for photo in site.data.photos %}
   {% capture caption %}{{ photo.title }}{% if photo.place and photo.place != "" %}, {{ photo.place }}{% endif %}{% if photo.year %}, {{ photo.year }}{% endif %}{% endcapture %}
+  {% capture credit %}{% if photo.credit %}Photo by {% if photo.source %}<a href="{{ photo.source }}">{{ photo.credit }}</a>{% else %}{{ photo.credit }}{% endif %} on Unsplash{% endif %}{% endcapture %}
   <figure class="photo-grid__item">
     <a href="{{ base_path }}/images/photography/{{ photo.file }}" class="image-popup" title="{{ caption | strip | escape }}">
       <img src="{{ base_path }}/images/photography/{{ photo.file }}" alt="{{ caption | strip | escape }}" loading="lazy">
     </a>
-    <figcaption>{{ caption | strip }}</figcaption>
+    <figcaption>{{ caption | strip }}{% if photo.credit %}<br><span class="photo-credit">{{ credit | strip }}</span>{% endif %}</figcaption>
   </figure>
 {% endfor %}
 </div>
